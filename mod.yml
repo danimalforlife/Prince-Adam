@@ -1,0 +1,153 @@
+title: Prince Adam
+author: danimalforlife
+description: |+
+  Fixes The Beast
+
+assets:
+#Model Replacements#
+
+#Beast - Low Poly
+- name: obj/P_BB000.mdlx
+  multi: 
+  - name: obj/P_BB000_BTL.mdlx
+  - name: obj/P_BB000_TSURU.mdlx
+  - name: obj/P_BB000_RTN.mdlx
+  package: kh2_sixth
+  method: binarc
+  source:
+  - name: p_bb
+    type: model
+    method: copy
+    source:
+    - name: adam/adam_lp.model
+  - name: tim_
+    type: modeltexture
+    method: copy
+    source:
+    - name: adam/adam.texture
+
+#Beast - Suit
+- name: obj/N_BB020_TSURU.mdlx
+  multi: 
+  - name: obj/N_BB020_RTN.mdlx
+  package: kh2_fifth
+  method: binarc
+  source:
+  - name: n_bb
+    type: model
+    method: copy
+    source:
+    - name: adam/adam_lp_suit.model
+  - name: tim_
+    type: modeltexture
+    method: copy
+    source:
+    - name: adam/adam.texture
+
+#Beast - High Poly
+- name: obj/H_BB010.mdlx
+  multi: 
+  - name: obj/H_BB010_TSURU.mdlx
+  package: kh2_fifth
+  method: binarc
+  source:
+  - name: h_bb
+    type: model
+    method: copy
+    source:
+    - name: adam/adam_hp.model
+  - name: tim_
+    type: modeltexture
+    method: copy
+    source:
+    - name: adam/adam.texture
+
+#Beast - High Poly Suit
+- name: obj/H_BB010.mdlx
+  multi: 
+  - name: obj/H_BB020_TSURU.mdlx
+  package: kh2_fifth
+  method: binarc
+  source:
+  - name: h_bb
+    type: model
+    method: copy
+    source:
+    - name: adam/adam_hp_suit.model
+  - name: tim_
+    type: modeltexture
+    method: copy
+    source:
+    - name: adam/adam.texture
+
+#Beast Textures
+- name: remastered/obj/P_BB000/-0.dds
+  multi:
+  - name: remastered/obj/P_BB000_BTL/-0.dds
+  - name: remastered/obj/P_BB000_TSURU/-0.dds
+  - name: remastered/obj/P_BB000_RTN/-0.dds
+  package: kh2_sixth
+  platform: pc
+  method: copy
+  source:
+  - name: textures/0.dds
+
+- name: remastered/obj/N_BB020_TSURU/-0.dds
+  multi:
+  - name: remastered/obj/N_BB020_RTN/-0.dds
+  - name: remastered/obj/H_BB010/-0.dds
+  - name: remastered/obj/H_BB010_TSURU/-0.dds
+  - name: remastered/obj/H_BB020_TSURU/-0.dds
+  package: kh2_fifth
+  platform: pc
+  method: copy
+  source:
+  - name: textures/0.dds
+
+
+- name: remastered/obj/P_BB000/-1.dds
+  multi:
+  - name: remastered/obj/P_BB000_BTL/-1.dds
+  - name: remastered/obj/P_BB000_TSURU/-1.dds
+  - name: remastered/obj/P_BB000_RTN/-1.dds
+  package: kh2_sixth
+  platform: pc
+  method: copy
+  source:
+  - name: textures/1.dds
+
+- name: remastered/obj/N_BB020_TSURU/-1.dds
+  multi:
+  - name: remastered/obj/N_BB020_RTN/-1.dds
+  - name: remastered/obj/H_BB010/-1.dds
+  - name: remastered/obj/H_BB010_TSURU/-1.dds
+  - name: remastered/obj/H_BB020_TSURU/-1.dds
+  package: kh2_fifth
+  platform: pc
+  method: copy
+  source:
+  - name: textures/1.dds
+
+
+- name: remastered/obj/P_BB000/-2.dds
+  multi:
+  - name: remastered/obj/P_BB000_BTL/-2.dds
+  - name: remastered/obj/P_BB000_TSURU/-2.dds
+  - name: remastered/obj/P_BB000_RTN/-2.dds
+  package: kh2_sixth
+  platform: pc
+  method: copy
+  source:
+  - name: textures/2.dds
+
+- name: remastered/obj/N_BB020_TSURU/-2.dds
+  multi:
+  - name: remastered/obj/N_BB020_RTN/-2.dds
+  - name: remastered/obj/H_BB010/-2.dds
+  - name: remastered/obj/H_BB010_TSURU/-2.dds
+  - name: remastered/obj/H_BB020_TSURU/-2.dds
+  package: kh2_fifth
+  platform: pc
+  method: copy
+  source:
+  - name: textures/2.dds
